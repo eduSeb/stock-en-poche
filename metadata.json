@@ -1,0 +1,6 @@
+{
+  "name": "Garde-Manger",
+  "description": "PWA de gestion du stock alimentaire, suivi DLC/DDM anti-gaspillage, liste de courses automatique et planificateur de menus pour votre foyer.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
